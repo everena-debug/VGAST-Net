@@ -1,0 +1,12 @@
+# audio is distributed separately (see README)
+*.mp3
+*.wav
+*.flac
+# model checkpoints and large intermediates
+*.pt
+*.pth
+*.ckpt
+*.npy
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
