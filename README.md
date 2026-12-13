@@ -27,7 +27,7 @@ results/
 
 ## Data
 
-The audio corpus is available at **[dataset link]**. It is organised as
+The audio corpus is organised as
 `<Instrument>/<Emotion>/<file>` (for example `Flute/Calm/Morning Flute calm Music _1.mp3`), and
 `data/file_manifest.csv` lists every file with its labels. The notebooks discover the files under `/kaggle/input`
 automatically, so the folder only has to be attached as a Kaggle dataset.
