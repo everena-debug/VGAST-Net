@@ -1,0 +1,4 @@
+instrument,voiced_ratio,octave_corrected_frac,leap_up_rate,leap_down_rate
+Flute,0.7693,0.0319,0.8504,0.7188
+Veena,0.5926,0.0798,2.7105,2.7472
+Violin,0.3924,0.0607,1.1165,1.0319

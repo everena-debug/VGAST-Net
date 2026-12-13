@@ -1,0 +1,7 @@
+step,seconds,real_time_factor (time / 20 s audio)
+"Preprocessing + 5 log-Mel windows (CPU, one clip)",0.0694925800999954,0.00347462900499977
+"VGAST-Net forward, one fold model, batch 1 (cuda)",0.10925511536664392,0.005462755768332196
+"Five-fold ensemble, shared frozen blocks, batch 1 (cuda)",0.29841746266668756,0.014920873133334378
+"Throughput, one fold model, batch 16 (cuda), seconds per clip",0.11899375291874889,0.0059496876459374445
+"Peak GPU memory, one-clip inference (GB)",1.221663232,
+"VGAST-Net forward, one fold model, batch 1 (CPU, 4 threads)",5.725900675000048,0.2862950337500024

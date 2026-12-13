@@ -1,0 +1,8 @@
+model,GFLOPs
+"VGAST-Net (one fold model, one 20 s clip = 5 windows)",1033.532282112
+cVAE-GAN decoder (one synthetic window),0.490995712
+"CNN (4-layer, from scratch) (one clip = 5 windows)",5.28483328
+ResNet-18 (ImageNet-pretrained CNN) (one clip = 5 windows),47.37470464
+CRNN (CNN + BiGRU) (one clip = 5 windows),16.1903616
+BiLSTM (log-Mel frames) (one clip = 5 windows),0.00067584
+Transformer (from scratch) (one clip = 5 windows),3.04089088

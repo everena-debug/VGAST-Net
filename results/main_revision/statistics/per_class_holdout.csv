@@ -1,0 +1,33 @@
+model,task,class,precision,recall,f1,support
+"ResNet-18 encoder, no cVAE-GAN",emotion,Calm,1.0,0.9166666666666666,0.9565217391304348,36
+"ResNet-18 encoder, no cVAE-GAN",emotion,Happy,0.9772727272727273,1.0,0.9885057471264368,43
+"ResNet-18 encoder, no cVAE-GAN",emotion,Relax,0.9210526315789473,0.9722222222222222,0.9459459459459459,36
+"ResNet-18 encoder, no cVAE-GAN",emotion,Sad,1.0,1.0,1.0,36
+"ResNet-18 encoder, no cVAE-GAN",instrument,Flute,1.0,1.0,1.0,21
+"ResNet-18 encoder, no cVAE-GAN",instrument,Tabla,1.0,1.0,1.0,48
+"ResNet-18 encoder, no cVAE-GAN",instrument,Veena,1.0,1.0,1.0,42
+"ResNet-18 encoder, no cVAE-GAN",instrument,Violin,1.0,1.0,1.0,40
+ResNet-18 encoder + cVAE-GAN,emotion,Calm,1.0,0.9166666666666666,0.9565217391304348,36
+ResNet-18 encoder + cVAE-GAN,emotion,Happy,0.9772727272727273,1.0,0.9885057471264368,43
+ResNet-18 encoder + cVAE-GAN,emotion,Relax,0.9210526315789473,0.9722222222222222,0.9459459459459459,36
+ResNet-18 encoder + cVAE-GAN,emotion,Sad,1.0,1.0,1.0,36
+ResNet-18 encoder + cVAE-GAN,instrument,Flute,1.0,1.0,1.0,21
+ResNet-18 encoder + cVAE-GAN,instrument,Tabla,1.0,1.0,1.0,48
+ResNet-18 encoder + cVAE-GAN,instrument,Veena,1.0,1.0,1.0,42
+ResNet-18 encoder + cVAE-GAN,instrument,Violin,1.0,1.0,1.0,40
+"AST encoder, no cVAE-GAN (two-stage)",emotion,Calm,1.0,0.9166666666666666,0.9565217391304348,36
+"AST encoder, no cVAE-GAN (two-stage)",emotion,Happy,0.9555555555555556,1.0,0.9772727272727273,43
+"AST encoder, no cVAE-GAN (two-stage)",emotion,Relax,0.9210526315789473,0.9722222222222222,0.9459459459459459,36
+"AST encoder, no cVAE-GAN (two-stage)",emotion,Sad,1.0,0.9722222222222222,0.9859154929577465,36
+"AST encoder, no cVAE-GAN (two-stage)",instrument,Flute,1.0,1.0,1.0,21
+"AST encoder, no cVAE-GAN (two-stage)",instrument,Tabla,1.0,1.0,1.0,48
+"AST encoder, no cVAE-GAN (two-stage)",instrument,Veena,1.0,1.0,1.0,42
+"AST encoder, no cVAE-GAN (two-stage)",instrument,Violin,1.0,1.0,1.0,40
+AST encoder + cVAE-GAN = VGAST-Net (revision rerun),emotion,Calm,1.0,0.9166666666666666,0.9565217391304348,36
+AST encoder + cVAE-GAN = VGAST-Net (revision rerun),emotion,Happy,0.9555555555555556,1.0,0.9772727272727273,43
+AST encoder + cVAE-GAN = VGAST-Net (revision rerun),emotion,Relax,0.9210526315789473,0.9722222222222222,0.9459459459459459,36
+AST encoder + cVAE-GAN = VGAST-Net (revision rerun),emotion,Sad,1.0,0.9722222222222222,0.9859154929577465,36
+AST encoder + cVAE-GAN = VGAST-Net (revision rerun),instrument,Flute,1.0,1.0,1.0,21
+AST encoder + cVAE-GAN = VGAST-Net (revision rerun),instrument,Tabla,1.0,1.0,1.0,48
+AST encoder + cVAE-GAN = VGAST-Net (revision rerun),instrument,Veena,1.0,1.0,1.0,42
+AST encoder + cVAE-GAN = VGAST-Net (revision rerun),instrument,Violin,1.0,1.0,1.0,40

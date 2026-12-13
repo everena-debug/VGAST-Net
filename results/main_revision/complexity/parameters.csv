@@ -1,0 +1,20 @@
+component,parameters,parameters_M
+AST patch embedding,1131264,1.131264
+AST blocks 1-8 (frozen),56702976,56.702976
+AST blocks 9-12 (fine-tuned in Stage 2),28353024,28.353024
+BiLSTM,2101248,2.101248
+Inter-window Transformer,4205568,4.205568
+Attention pooling,65793,0.065793
+Clip heads,4104,0.004104
+Window heads,6152,0.006152
+Total VGAST-Net classifier,92570129,92.570129
+Trainable in Stage 1,6382865,6.382865
+Trainable in Stage 2,34735889,34.735889
+cVAE-GAN generator (encoder + decoder),7311905,7.311905
+cVAE-GAN critic,174705,0.174705
+Auxiliary CNN,241992,0.241992
+"Baseline: CNN (4-layer, from scratch)",241992,0.241992
+Baseline: ResNet-18 (ImageNet-pretrained CNN),11180616,11.180616
+Baseline: CRNN (CNN + BiGRU),802121,0.802121
+Baseline: BiLSTM (log-Mel frames),662025,0.662025
+Baseline: Transformer (from scratch),2406664,2.406664

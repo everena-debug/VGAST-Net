@@ -1,0 +1,10 @@
+split,instrument,Calm,Happy,Relax,Sad,All
+locked hold-out,Flute,5,2,10,4,21
+locked hold-out,Tabla,12,20,4,12,48
+locked hold-out,Veena,9,11,12,10,42
+locked hold-out,Violin,10,10,10,10,40
+train/validation (5-fold CV),Flute,19,11,40,15,85
+train/validation (5-fold CV),Tabla,48,79,14,48,189
+train/validation (5-fold CV),Veena,37,42,48,41,168
+train/validation (5-fold CV),Violin,40,40,40,40,160
+All,,180,215,178,180,753

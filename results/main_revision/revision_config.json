@@ -1,0 +1,15 @@
+{
+  "baseline_epochs": 20,
+  "baseline_bs": 32,
+  "lr_scratch": 0.001,
+  "lr_pretrained": 0.0003,
+  "temporal_epochs": 15,
+  "cnnclip_epochs": 15,
+  "cnnclip_bs": 8,
+  "retrain_full_if_missing": true,
+  "time_budget_h": 11.0,
+  "n_jobs": 4,
+  "run_robustness": true,
+  "run_pitch_tempo": true,
+  "run_cnn_with_gan": true
+}

@@ -1,0 +1,9 @@
+{
+  "seg_sec": 2.0,
+  "n_seg": 5,
+  "baseline_epochs": 20,
+  "baseline_bs": 32,
+  "lr_scratch": 0.001,
+  "lr_pretrained": 0.0003,
+  "n_jobs": 4
+}

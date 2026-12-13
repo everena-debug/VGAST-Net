@@ -1,0 +1,15 @@
+# Tested on Kaggle (Python 3.11, 2 x NVIDIA Tesla T4). Kaggle's default image already provides these packages.
+torch>=2.0
+torchvision>=0.15
+transformers>=4.40      # MIT/ast-finetuned-audioset-10-10-0.4593 is downloaded from Hugging Face (Internet ON)
+librosa>=0.10
+soundfile>=0.12
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+matplotlib>=3.7
+tqdm>=4.65
+joblib>=1.3
+umap-learn>=0.5
+# ffmpeg (system package) is used for the MP3 robustness condition; it is preinstalled on Kaggle.

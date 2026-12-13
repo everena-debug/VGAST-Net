@@ -1,0 +1,43 @@
+model,file length,clips,emo_accuracy
+"Instrument + clip length only (random forest, no audio content)",< 10 s,213,0.8826291079812206
+"Instrument + clip length only (random forest, no audio content)",10 to 20 s,300,0.68
+"Instrument + clip length only (random forest, no audio content)",>= 20 s,240,0.8875
+"Instrument + clip length only (random forest, no audio content)",instrument Flute,106,0.8301886792452831
+"Instrument + clip length only (random forest, no audio content)",instrument Tabla,237,0.9071729957805907
+"Instrument + clip length only (random forest, no audio content)",instrument Veena,210,0.9095238095238095
+"Instrument + clip length only (random forest, no audio content)",instrument Violin,200,0.555
+"4-layer CNN, 2 s segments",< 10 s,213,0.9906103286384976
+"4-layer CNN, 2 s segments",10 to 20 s,300,0.9833333333333333
+"4-layer CNN, 2 s segments",>= 20 s,240,0.9208333333333333
+"4-layer CNN, 2 s segments",instrument Flute,106,0.8301886792452831
+"4-layer CNN, 2 s segments",instrument Tabla,237,0.9915611814345991
+"4-layer CNN, 2 s segments",instrument Veena,210,1.0
+"4-layer CNN, 2 s segments",instrument Violin,200,0.97
+"ResNet-18 (ImageNet), 2 s segments",< 10 s,213,1.0
+"ResNet-18 (ImageNet), 2 s segments",10 to 20 s,300,0.99
+"ResNet-18 (ImageNet), 2 s segments",>= 20 s,240,0.9333333333333333
+"ResNet-18 (ImageNet), 2 s segments",instrument Flute,106,0.8679245283018868
+"ResNet-18 (ImageNet), 2 s segments",instrument Tabla,237,1.0
+"ResNet-18 (ImageNet), 2 s segments",instrument Veena,210,0.9952380952380953
+"ResNet-18 (ImageNet), 2 s segments",instrument Violin,200,0.98
+"CRNN, 2 s segments",< 10 s,213,0.9953051643192489
+"CRNN, 2 s segments",10 to 20 s,300,0.99
+"CRNN, 2 s segments",>= 20 s,240,0.9333333333333333
+"CRNN, 2 s segments",instrument Flute,106,0.8679245283018868
+"CRNN, 2 s segments",instrument Tabla,237,1.0
+"CRNN, 2 s segments",instrument Veena,210,0.9952380952380953
+"CRNN, 2 s segments",instrument Violin,200,0.975
+"AST frozen + logistic regression, 2 s segments",< 10 s,213,0.9906103286384976
+"AST frozen + logistic regression, 2 s segments",10 to 20 s,300,0.9766666666666667
+"AST frozen + logistic regression, 2 s segments",>= 20 s,240,0.8916666666666667
+"AST frozen + logistic regression, 2 s segments",instrument Flute,106,0.8018867924528302
+"AST frozen + logistic regression, 2 s segments",instrument Tabla,237,0.9915611814345991
+"AST frozen + logistic regression, 2 s segments",instrument Veena,210,0.9952380952380953
+"AST frozen + logistic regression, 2 s segments",instrument Violin,200,0.945
+"AST fine-tuned (last 4 blocks), 2 s segments",< 10 s,213,1.0
+"AST fine-tuned (last 4 blocks), 2 s segments",10 to 20 s,300,0.9866666666666667
+"AST fine-tuned (last 4 blocks), 2 s segments",>= 20 s,240,0.9208333333333333
+"AST fine-tuned (last 4 blocks), 2 s segments",instrument Flute,106,0.8679245283018868
+"AST fine-tuned (last 4 blocks), 2 s segments",instrument Tabla,237,1.0
+"AST fine-tuned (last 4 blocks), 2 s segments",instrument Veena,210,1.0
+"AST fine-tuned (last 4 blocks), 2 s segments",instrument Violin,200,0.955

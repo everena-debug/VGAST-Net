@@ -1,0 +1,16 @@
+A,B,mcnemar_oof_p,mcnemar_holdout_p
+"Instrument + clip length only (random forest, no audio content)","4-layer CNN, 2 s segments",5.046110811696225e-20,6.618769839406013e-05
+"Instrument + clip length only (random forest, no audio content)","ResNet-18 (ImageNet), 2 s segments",4.31422564584497e-22,4.649162292480469e-06
+"Instrument + clip length only (random forest, no audio content)","CRNN, 2 s segments",7.773637554307047e-22,4.649162292480469e-06
+"Instrument + clip length only (random forest, no audio content)","AST frozen + logistic regression, 2 s segments",3.028830399743235e-15,1.9301194697618484e-05
+"Instrument + clip length only (random forest, no audio content)","AST fine-tuned (last 4 blocks), 2 s segments",1.162068542288481e-20,4.649162292480469e-06
+"4-layer CNN, 2 s segments","ResNet-18 (ImageNet), 2 s segments",0.1796875,0.5
+"4-layer CNN, 2 s segments","CRNN, 2 s segments",0.21875,0.5
+"4-layer CNN, 2 s segments","AST frozen + logistic regression, 2 s segments",0.021270751953125,1.0
+"4-layer CNN, 2 s segments","AST fine-tuned (last 4 blocks), 2 s segments",1.0,0.5
+"ResNet-18 (ImageNet), 2 s segments","CRNN, 2 s segments",1.0,1.0
+"ResNet-18 (ImageNet), 2 s segments","AST frozen + logistic regression, 2 s segments",6.103515625e-05,1.0
+"ResNet-18 (ImageNet), 2 s segments","AST fine-tuned (last 4 blocks), 2 s segments",0.2890625,1.0
+"CRNN, 2 s segments","AST frozen + logistic regression, 2 s segments",0.0001220703125,1.0
+"CRNN, 2 s segments","AST fine-tuned (last 4 blocks), 2 s segments",0.453125,1.0
+"AST frozen + logistic regression, 2 s segments","AST fine-tuned (last 4 blocks), 2 s segments",0.00341796875,1.0
